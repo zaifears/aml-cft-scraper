@@ -1,0 +1,15 @@
+# Virtual Environment
+.venv/
+__pycache__/
+
+# Playwright & Edge Data
+edge_automation_profile/
+
+# PyInstaller Build Files
+build/
+dist/
+*.spec
+
+# Tool Outputs
+screenshots/
+bkash_pgw_tracker.xlsx

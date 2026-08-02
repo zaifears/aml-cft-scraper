@@ -1,0 +1,19 @@
+Create the virtual environment only once, first time:
+
+python -m venv .venv
+
+
+WHAT TO DO EVERYDAY
+
+Activate it:
+
+.\.venv\Scripts\Activate.ps1
+
+
+To make the exe
+
+pip install pyinstaller
+
+now:
+
+pyinstaller --onefile --add-data ".venv\Lib\site-packages\playwright\driver;playwright\driver" bkash_pgw.py
